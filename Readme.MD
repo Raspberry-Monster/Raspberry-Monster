@@ -1,24 +1,38 @@
-# Raspberry-Monster's Introduction
+# Raspberry-Monster 👋
 
-## Hi There!👋
+Hi there! I'm **Raspberry Kan (Yu-Chia Kan)**, a 19-year-old student at Huaqiao University and an enthusiast of software, systems, and all kinds of interesting technology.
 
-This is Raspberry-Monster, a 19-year-old Taiwanese (or you can regarded me as a Chinese) who is studying in Huaqiao University and fighting against depression.
+I enjoy exploring things from high-level applications all the way down to operating systems.
 
-You can call me Raspberry Kan or 树莓 (for Chinese users). Allen Kan or Yu-Chia Kan are accepted but not recommended.
+> Let's build something **INTERESTING**! (XD)
 
+## 🔭 What I'm Exploring
 
-Let's do something INTERESTING (XD)
+Recently, I've been spending more time on:
 
-## Developing Environment
-[![Windows 10](https://img.shields.io/badge/Windows%2010-00adef?style=flat-square&logo=windows&logoColor=ffffff)](https://www.microsoft.com/windows)
-[![Windows 11](https://img.shields.io/badge/Windows%2011-00adef?style=flat-square&logo=windows&logoColor=ffffff)](https://www.microsoft.com/windows)
+* 🐧 **Linux & Embedded Systems**
+* ⚙️ **U-Boot & low-level system development**
+* 📺 **Multimedia systems**
+* 🪟 **Windows application development**
+* 🎨 **GPU / graphics programming**
+* 🤖 **AI & image processing**
 
-Notice: This is Raspberry's personal account. Repositories are my own
+I like learning how things work underneath — not just how to use them.
 
-## Raspberry’s Footsteps
+## 🛠️ Development Environment
 
-![Raspberry's github stats](https://github-readme-stats.vercel.app/api?username=Raspberry-Monster)
+[![Windows 11](https://img.shields.io/badge/Windows%2011-00adef?style=flat-square\&logo=windows\&logoColor=ffffff)](https://www.microsoft.com/windows)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=000000)](https://kernel.org/)
 
-## Donations
+This is my **personal GitHub account**.
+The projects and opinions expressed in my repositories are my own.
+
+## 📊 Raspberry's Footsteps
+
+![Raspberry's GitHub stats](https://github-stats-extended.vercel.app/api?username=Raspberry-Monster\&theme=radical)
+
+## 💖 Support
+
+If you like what I'm building:
 
 [爱发电](https://afdian.com/a/raspberry_kan)
